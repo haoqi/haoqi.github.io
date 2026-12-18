@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Haoqi Li's Homepage</title>
-  <meta name="description" content="Haoqi Li — Senior Research Scientist at Netflix working on multilingual speech, expressive voice generation, and multimodal evaluation.">
+  <meta name="description" content="Haoqi Li — Senior Research Scientist at Netflix working on controllable speech generation, LLM judges, and LLM post-training.">
   <meta property="og:title" content="Haoqi Li — Speech &amp; Multimodal AI Research Scientist">
-  <meta property="og:description" content="Senior Research Scientist at Netflix working on multilingual speech understanding, expressive voice generation, and multimodal evaluation.">
-  <meta property="og:image" content="assets/profile.jpg">
+  <meta property="og:description" content="Senior Research Scientist at Netflix working on controllable speech generation, LLM judges, and LLM post-training.">
+  <meta property="og:image" content="https://haoqi.github.io/assets/profile.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,13 +38,14 @@
       <p class="title">Senior Research Scientist · Netflix</p>
       <p>
         I am a Senior Research Scientist at
-        <a href="https://research.netflix.com/">Netflix Research &amp; Globalization DSE</a>, working on
-        <strong>speech and multimodal AI</strong> for <strong>multilingual understanding, generation, and evaluation</strong>,
-        with the goal of removing language barriers from the Netflix experience.
+        <a href="https://research.netflix.com/">Netflix Research</a> &amp; Globalization DSE, working on
+        <strong>speech and multimodal AI</strong>. I serve as technical lead for <strong>speech generation</strong> and build
+        <strong>LLM judges and evaluators</strong> for speech, multimodal, and agent systems. I also work on
+        <strong>LLM post-training</strong> and <strong>multilingual speech recognition</strong>.
       </p>
       <p>
-        Previously, I was a Senior Research Scientist at <a href="https://www.hume.ai/">Hume AI</a>,
-        building the expressive speech generation engine behind its first empathic voice interface, and an
+        Previously, I was a Senior Research Scientist at <a href="https://www.hume.ai/">Hume AI</a>, where I was the technical lead for
+        the expressive speech generation engine behind its first <a href="https://www.hume.ai/blog/introducing-hume-evi-api">empathic voice interface</a>, and an
         Applied Scientist on the <a href="https://aws.amazon.com/ai/">AWS AI</a> Speech team.
         I received my Ph.D. in Electrical Engineering from the
         <a href="https://sail.usc.edu/">Signal Analysis and Interpretation Lab (SAIL)</a> at USC, advised by
@@ -65,8 +66,9 @@
   <!-- ===================== News ===================== -->
   <h2 id="news">News</h2>
   <ul class="news">
-    <li><span class="date">Oct 2026</span><span><span class="badge-new">NEW</span>Preprint: <a href="https://arxiv.org/abs/2610.07524">Region-Aware Masking for Accent-Robust Cross-Lingual TTS</a> — cuts perceived accent leakage from 4.3 to 0.5 (0–5 scale).</span></li>
-    <li><span class="date">Sep 2026</span><span><span class="badge-new">NEW</span>Three preprints on speech &amp; multimodal judges: <a href="https://arxiv.org/abs/2609.34582">SpeechCritic</a> (diagnostic speech judge from limited human preferences), <a href="https://arxiv.org/abs/2609.36979">Louder, Longer, Livelier</a> (understand acoustic bias in speech LLM judges), and <a href="https://arxiv.org/abs/2610.00825">Align Then Reason</a> (multimodal lip-sync judge).</span></li>
+    <li><span class="date">Dec 2026</span><span><span class="badge-new">NEW</span><a href="https://arxiv.org/abs/2609.34582">SpeechCritic</a> accepted to <strong>ICLR 2027</strong>.</span></li>
+    <li><span class="date">Oct 2026</span><span><span class="badge-new">NEW</span>Preprint: <a href="https://arxiv.org/abs/2610.07524">Region-Aware Masking for Accent-Robust Cross-Lingual TTS</a> — cuts perceived accent leakage from 4.3 to 0.5 (0–5 scale) versus an unadapted baseline.</span></li>
+    <li><span class="date">Sep 2026</span><span>Three preprints on speech &amp; multimodal judges: <a href="https://arxiv.org/abs/2609.34582">SpeechCritic</a> (diagnostic speech judge from limited human preferences), <a href="https://arxiv.org/abs/2609.36979">Louder, Longer, Livelier</a> (auditing acoustic bias in speech LLM judges), and <a href="https://arxiv.org/abs/2610.00825">Align Then Reason</a> (multimodal lip-sync judge).</span></li>
     <li><span class="date">Feb 2024</span><span>Joined <strong>Netflix</strong> as a Senior Research Scientist in the Globalization team.</span></li>
     <li><span class="date">Feb 2023</span><span>Joined <strong>Hume AI</strong> as a Senior Research Scientist working on empathic voice interfaces.</span></li>
     <li><span class="date">Jan 2021</span><span>Joined <strong>AWS AI</strong> as an Applied Scientist (speaker verification, spoofing detection, ASR).</span></li>
@@ -76,11 +78,11 @@
 
   <!-- ===================== Research ===================== -->
   <h2 id="research">Research and Projects</h2>
-  <p>My research and projects span speech and multimodal AI, with a focus on expressive speech generation, multilingual speech recognition and understanding, and evaluation of AI models and agents.</p>
+  <p>My research and projects span speech and multimodal AI, with a focus on controllable speech generation, LLM judges and agent evaluation, and multilingual speech recognition.</p>
   <ul class="compact">
-    <li><strong>Expressive and multilingual speech generation:</strong> LLM-based and non-autoregressive (NAR) approaches to controllable text-to-speech (TTS) and cross-lingual voice generation, with post-training for pronunciation, prosody, and dubbing quality.</li>
-    <li><strong>Speech recognition and localization:</strong> LLM-based multilingual speech recognition and understanding, accent-robust automatic speech recognition (ASR), and LLM-based subtitle translation.</li>
-    <li><strong>LLM-as-a-judge and agent evaluation:</strong> Learning diagnostic speech judges from human preferences, assessing audio-visual synchronization in dubbing, and building evidence-grounded evaluators for content-understanding agents.</li>
+    <li><strong>Controllable and cross-lingual speech generation:</strong> LLM-based autoregressive, non-autoregressive (NAR), and hybrid text-to-speech (TTS) for dubbing, fine-tuning for pronunciation, prosody, and dubbing quality, and accent-robust cross-lingual voice generation.</li>
+    <li><strong>LLM judges and agent evaluation:</strong> Post-training diagnostic speech judges from limited human preferences, auditing bias in speech LLM judges, assessing lip sync in dubbing, and building evidence-grounded judges for content-understanding agents.</li>
+    <li><strong>Multilingual speech recognition and localization:</strong> LLM-based multilingual automatic speech recognition (ASR), mitigating repetition loops in generated transcripts, accent-robust ASR, and LLM-based subtitle translation.</li>
     <li><strong>Speaker verification and speech authenticity:</strong> Self-supervised learning of speaker representations, speaker verification, and synthetic-speech spoofing detection.</li>
     <li><strong>Affective computing:</strong> Emotion and behavior modeling from speech, language, and visual signals through transfer learning and unsupervised representation learning.</li>
   </ul>
@@ -91,17 +93,17 @@
     <li>
       <div class="role">Senior Research Scientist — Netflix</div>
       <div class="when">Feb 2024 – present · Los Gatos, CA · Globalization, Research &amp; DSE</div>
-      <p>Lead research and development in controllable speech generation for dubbing, speech quality assessment, and evaluation of content-understanding agents. Also work on LLM-based speech recognition and subtitle translation projects. Mentor researchers and interns.</p>
+      <p>Lead research and development in controllable speech generation for dubbing and in speech LLM judges, including LLM post-training. Also develop LLM judges for content-understanding agents and work on LLM-based speech recognition and subtitle translation. Mentor researchers and interns.</p>
     </li>
     <li>
       <div class="role">Senior Research Scientist — Hume AI</div>
       <div class="when">Feb 2023 – Feb 2024 · Sunnyvale, CA</div>
-      <p>Technical lead for controllable speech generation and conversational systems for Hume AI’s first empathic voice interface. Also worked on speech emotion recognition models to capture nuanced human expression.</p>
+      <p>Technical lead for the expressive speech generation engine behind Hume AI’s first <a href="https://www.hume.ai/blog/introducing-hume-evi-api">empathic voice interface</a>, and core contributor to its conversational systems. Also worked on speech emotion recognition models to capture nuanced human expression.</p>
     </li>
     <li>
       <div class="role">Applied Scientist — Amazon AWS AI</div>
       <div class="when">Jan 2021 – Feb 2023 · Sunnyvale, CA</div>
-      <p>Developed speaker verification and spoofing-detection models for Amazon Connect Voice ID, improved accented-speech recognition, and researched self-supervised speaker representation learning.</p>
+      <p>Developed speaker verification and spoofing-detection models for Amazon Connect Voice ID, improved production ASR by more than 3% on African American accented speech, and researched self-supervised speaker representation learning.</p>
     </li>
     <li>
       <div class="role">Research Assistant — USC SAIL</div>
@@ -121,7 +123,7 @@
 
   <!-- ===================== Publications ===================== -->
   <h2 id="publications">Publications</h2>
-  <p class="section-note">Selected papers are representative. * denotes equal contribution. Full list on <a href="https://scholar.google.com/citations?user=QqpAM60AAAAJ&amp;hl=en">Google Scholar</a>.</p>
+  <p class="section-note">* denotes equal contribution. Full list on <a href="https://scholar.google.com/citations?user=QqpAM60AAAAJ&amp;hl=en">Google Scholar</a>.</p>
   <div class="filters" role="group" aria-label="Filter publications">
     <button class="active" data-filter="selected" aria-pressed="true">Selected</button>
     <button data-filter="all" aria-pressed="false">All</button>
@@ -145,6 +147,16 @@
     </div>
 
     <div class="paper featured" data-tags="judge">
+      <a class="teaser" href="assets/papers/huo2026speechcritic.jpg" title="View figure"><img src="assets/papers/huo2026speechcritic.jpg" alt="Figure: ICLR 2027" loading="lazy"><span class="venue-tag">ICLR 2027</span></a>
+      <div class="paper-body">
+        <a class="paper-title" href="https://arxiv.org/abs/2609.34582">SpeechCritic: Learning a Diagnostic Speech Judge from Limited Human Preferences</a>
+        <div class="paper-authors">Mingyue Huo, Shivam Mehta, Bhavin Jawade, Yinghong Lan, <span class="me">Haoqi Li</span></div>
+        <div class="paper-venue">ICLR, 2027</div>
+        <div class="paper-links"><a href="https://arxiv.org/pdf/2609.34582">PDF</a> / <a href="https://github.com/Netflix-Skunkworks/SpeechCritic">code</a></div>
+      </div>
+    </div>
+
+    <div class="paper featured" data-tags="judge">
       <a class="teaser" href="assets/papers/huo2026louder.jpg" title="View figure"><img src="assets/papers/huo2026louder.jpg" alt="Figure: arXiv 2026" loading="lazy"><span class="venue-tag">arXiv 2026</span></a>
       <div class="paper-body">
         <a class="paper-title" href="https://arxiv.org/abs/2609.36979">Louder, Longer, Livelier: Acoustic Shortcuts and Underspecified Rationales in Speech LLM Judges</a>
@@ -155,16 +167,6 @@
     </div>
 
     <div class="paper featured" data-tags="judge">
-      <a class="teaser" href="assets/papers/huo2026speechcritic.jpg" title="View figure"><img src="assets/papers/huo2026speechcritic.jpg" alt="Figure: arXiv 2026" loading="lazy"><span class="venue-tag">arXiv 2026</span></a>
-      <div class="paper-body">
-        <a class="paper-title" href="https://arxiv.org/abs/2609.34582">SpeechCritic: Learning a Diagnostic Speech Judge from Limited Human Preferences</a>
-        <div class="paper-authors">Mingyue Huo, Shivam Mehta, Bhavin Jawade, Yinghong Lan, <span class="me">Haoqi Li</span></div>
-        <div class="paper-venue">arXiv preprint, 2026</div>
-        <div class="paper-links"><a href="https://arxiv.org/pdf/2609.34582">PDF</a> / <a href="https://github.com/Netflix-Skunkworks/SpeechCritic">code</a></div>
-      </div>
-    </div>
-
-    <div class="paper" data-tags="judge">
       <a class="teaser" href="assets/papers/liu2026alignthenreason.jpg" title="View figure"><img src="assets/papers/liu2026alignthenreason.jpg" alt="Figure: arXiv 2026" loading="lazy"><span class="venue-tag">arXiv 2026</span></a>
       <div class="paper-body">
         <a class="paper-title" href="https://arxiv.org/abs/2610.00825">Align Then Reason: A Multimodal Lip-Sync Judge for Dubbing</a>
@@ -204,7 +206,7 @@
     </div>
 
     <div class="paper" data-tags="affect">
-      <a class="teaser" href="assets/papers/li2021acted.jpg" title="View figure"><img src="assets/papers/li2021acted.jpg" alt="Figure: IS 2021" loading="lazy"><span class="venue-tag">IS 2021</span></a>
+      <a class="teaser" href="assets/papers/li2021acted.jpg" title="View figure"><img src="assets/papers/li2021acted.jpg" alt="Figure: Interspeech 2021" loading="lazy"><span class="venue-tag">Interspeech 2021</span></a>
       <div class="paper-body">
         <a class="paper-title" href="https://arxiv.org/abs/2104.01978">Acted vs. Improvised: Domain Adaptation for Elicitation Approaches in Audio-Visual Emotion Recognition</a>
         <div class="paper-authors"><span class="me">Haoqi Li</span>, Yelin Kim, Cheng-Hao Kuo, Shrikanth Narayanan</div>
@@ -264,7 +266,7 @@
     </div>
 
     <div class="paper" data-tags="affect">
-      <a class="teaser" href="assets/papers/li2019cancer.jpg" title="View figure"><img src="assets/papers/li2019cancer.jpg" alt="Figure: IS 2019" loading="lazy"><span class="venue-tag">IS 2019</span></a>
+      <a class="teaser" href="assets/papers/li2019cancer.jpg" title="View figure"><img src="assets/papers/li2019cancer.jpg" alt="Figure: Interspeech 2019" loading="lazy"><span class="venue-tag">Interspeech 2019</span></a>
       <div class="paper-body">
         <a class="paper-title" href="https://arxiv.org/abs/1908.00908">Predicting Behavior in Cancer-Afflicted Patient and Spouse Interactions using Speech and Language</a>
         <div class="paper-authors"><span class="me">Haoqi Li*</span>, Sandeep Nallan Chakravarthula*, Shao-Yen Tseng, Maija Reblin, Panayiotis Georgiou</div>
@@ -304,7 +306,7 @@
     </div>
 
     <div class="paper" data-tags="affect">
-      <a class="teaser" href="assets/papers/li2016sparsely.jpg" title="View figure"><img src="assets/papers/li2016sparsely.jpg" alt="Figure: IS 2016" loading="lazy"><span class="venue-tag">IS 2016</span></a>
+      <a class="teaser" href="assets/papers/li2016sparsely.jpg" title="View figure"><img src="assets/papers/li2016sparsely.jpg" alt="Figure: Interspeech 2016" loading="lazy"><span class="venue-tag">Interspeech 2016</span></a>
       <div class="paper-body">
         <a class="paper-title" href="https://arxiv.org/abs/1606.04518">Sparsely Connected and Disjointly Trained Deep Neural Networks for Low Resource Behavioral Annotation: Acoustic Classification in Couples' Therapy</a>
         <div class="paper-authors"><span class="me">Haoqi Li</span>, Brian Baucom, Panayiotis Georgiou</div>
@@ -315,13 +317,8 @@
 
   </div>
 
-  <!-- ===================== Service ===================== -->
-  <h2>Service</h2>
-  <p><strong>Conference reviewer:</strong> ICASSP, Interspeech, ASRU, SLT, ACL, EMNLP, ACII, ICMI, IWSDS.</p>
-  <p><strong>Journal reviewer:</strong> IEEE/ACM TASLP, IEEE TAFFC, IEEE TMM, IEEE SPL, IEEE Access, Computer Speech &amp; Language, ACM TOMM, APSIPA TSIP, EURASIP JASM.</p>
-
   <footer>
-    © Haoqi Li, Last updated: Oct. 2026
+    © Haoqi Li, Last updated: Dec. 2026
     <a class="visitor-map" href="https://mapmyvisitors.com/web/1c8yi" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=6wpjHve-UAATYMgDuTMuVXviX2T3lM4QIyuDOSbgZLM&amp;cl=ffffff" alt="Visitor statistics" width="24"></a>
   </footer>
 </main>
